@@ -1602,6 +1602,3 @@ export default {
     await rateStore.set('cron:reminders:lastRun', nowIso, 7 * 24 * 60 * 60);
   },
 };
-export default {
-  fetch: handleWorkerRequest,
-};
