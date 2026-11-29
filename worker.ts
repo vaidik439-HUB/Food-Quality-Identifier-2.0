@@ -113,8 +113,7 @@ export interface WorkerRuntimeOverrides {
 
 // Per-isolate ephemeral fallback secret when CSRF_SECRET isn't configured in Cloudflare Secrets.
 // Setting CSRF_SECRET via `wrangler secret put CSRF_SECRET` is recommended so tokens survive isolate restarts.
-const FALLBACK_RUNTIME_SECRET = crypto.randomUUID() + '-' + crypto.randomUUID();
-
+// CSRF_SECRET must be configured as a Cloudflare Worker secret.
 function jsonResponse(
   body: unknown,
   status = 200,
